@@ -13,12 +13,26 @@ body {
 }
 
 .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
   border: 1px solid transparent;
   padding: 30px;
   border-radius: 20px;
   background-color: #ddd;
   box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,
     rgba(0, 0, 0, 0.22) 0px 15px 12px;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.wrapper:hover {
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+.wrapper div{
+  text-align: center;
 }
 
 .details {
@@ -29,7 +43,8 @@ body {
 }
 
 .track-art {
-  margin: 25px;
+  margin-top: 25px;
+  margin-bottom: 25px;
   height: 250px;
   width: 250px;
   border: 2px solid #fffafa;
@@ -92,6 +107,7 @@ body {
   align-items: center;
 }
 
+
 .seek_slider,
 .volume_slider {
   -webkit-appearance: none;
@@ -131,7 +147,9 @@ body {
 
 .current-time,
 .total-duration {
-  padding: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+
 }
 
 i.fa-volume-down,
